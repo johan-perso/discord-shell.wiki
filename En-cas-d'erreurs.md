@@ -19,7 +19,7 @@ Lors de l'exécution de Discord Shell, des erreurs peuvent apparaitre, dans ce c
 > - `npm install shelldiscord@latest -g`
 
 * Des fichiers peuvent être manquants
-> Si vous rencontrer ce genres d'erreurs, vous devrez potentiellement réinstaller le shell :
+> Si vous rencontrer ce genre d'erreur, vous devrez potentiellement réinstaller le shell :
 > - `Error: Cannot find module '*\discordshell\index.js'`
 > - `Error: Cannot find module '*'`
 
