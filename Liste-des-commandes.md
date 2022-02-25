@@ -95,7 +95,7 @@ Affiche la liste de vos amis (fonction réservée aux comptes utilisateurs).
 
 Affiche la liste des serveurs que vous avez rejoints.
 
-<img src="https://us-east-1.tixte.net/uploads/images.johanstickman.com/DiscordShell-serverlist.png" alt="Capture d'écran" width="1000">
+<img src="http://us-east-1.tixte.net/uploads/images.johanstickman.com/DiscordShell-serverlist.png" alt="Capture d'écran" width="1000">
 
 
 ## `memberlist`
