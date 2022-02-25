@@ -41,3 +41,22 @@ Répète le texte que vous voulez, permet aussi de répéter les fichiers du dos
 Affiche les fichiers présents dans le dossier `src/` et dans le [dossier de configuration](https://github.com/johan-perso/discord-shell/wiki#chemin-des-fichiers).
 
 <img src="https://us-east-1.tixte.net/uploads/images.johanstickman.com/DiscordShell-ls.png" alt="Capture d'écran" width="1000">
+
+
+## `connect`
+
+Permet de se connecter à son compte Discord à l'aide de son token. Pour rappel : Discord Shell supporte les comptes de bot, et les comptes utilisateurs malgré qu'ils soient interdits par Discord. Pour obtenir le token de votre compte utilisateur, suivez ce [tuto](https://text.johanstickman.com/v/153-YS0TSjcT85abfa38).
+
+Votre token sera enregistré dans un fichier sur votre disque (faites `echo {config/token.txt}` pour l'obtenir) afin de vous reconnecter automatiquement à chaque utilisation du shell.
+
+
+## `disconnect`
+
+Supprime votre token de la configuration, vous ne serez donc pas automatiquement reconnecter au prochain démarrage.
+
+
+## `account`
+
+Affiche des informations sur votre compte (ptdr j'me suis fait ban un double compte en prenant un screen sur un compte utilisateur faite gaffe les bg)
+
+<img src="https://us-east-1.tixte.net/uploads/images.johanstickman.com/DiscordShell-account.png" alt="Capture d'écran" width="1000">
