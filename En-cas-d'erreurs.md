@@ -1,5 +1,3 @@
-# En cas d'erreurs
-
 Lors de l'exécution de Discord Shell, des erreurs peuvent apparaitre, dans ce cas, tenter ces potentielles solutions ou signaler le problème en créant une Issue.
 
 * Mettez à jour NodeJS vers la version 15 (ou +)
