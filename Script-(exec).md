@@ -3,7 +3,7 @@ La commande `exec` permet l'utilisation de script JS, qui seront ""évalué"" da
 Cette commande peut s'utiliser de 3 manières :
 
 * `exec`
-> Vous emmène dans un "environnement" d'exécution, vous pourrerez en sortir en utilisant `exit()`.
+> Vous emmène dans un "environnement" d'exécution, vous pourrez en sortir en utilisant `exit()`.
 
 * `exec <code JS>`
 > Permet d'exécuter du code JS à partir des arguments, vous renvoie à la zone d'écriture de commande lorsque l'exécution a terminé (si code non asynchrone).
@@ -22,7 +22,7 @@ L'exécution à partir d'un lien peut être TRÈS dangereuse, puisqu'en l'utilis
 
 Avant d'exécuter le code, Discord Shell fait une vérification du code (bon elle sert quasi à rien vu que c'est plutôt simple de passer outre).
 
-En cas de code "malveillants", vous en serez d'abord alerter et le shell vous demandera une confirmation.
+En cas de code "malveillants", vous en serez d'abord alertéet le shell vous demandera une confirmation.
 
 
 ### Retour à la demande de commande
@@ -35,10 +35,10 @@ Lors de l'exécution de ce genre de script, le shell **ne va pas** retourner aut
 Discord Shell dispose de quelques fonctions dans son code que vous pouvez utiliser dans le vôtre :
 
 * `enterCommand()`
-> Retourne au menu principal, cette fonction DOIT être executé à la fin d'un script.
+> Retourne au menu principal, cette fonction DOIT être exécutée à la fin d'un script.
 
 * `setTerminalTitle(<titre>)`
-> Change le titre (ne fonctionne pas dans tout les terminals).
+> Change le titre (ne fonctionne pas dans tous les terminaux).
 
 * `getConfigPath()`
 > Affiche le [chemin de la configuration](https://github.com/johan-perso/discord-shell/wiki#chemin-des-fichiers) (différent selon l'OS utilisé).
@@ -56,7 +56,7 @@ Discord Shell dispose de quelques fonctions dans son code que vous pouvez utilis
 > Obtient la liste des dms et groupe à partir d'un token Discord.
 
 * (async) `getFromId(<id>, <type>)`
-> Obtient des informations sur un identifiant, le type doit faire parti de cette liste : "user", "guild", "channel", "group".
+> Obtient des informations sur un identifiant, le type doit faire partie de cette liste : "user", "guild", "channel", "group".
 
 * (async) `confirm(<message>, <valeur par défaut>)`
 > Effectue une demande de confirmation, la valeur par défaut doit être "true" ou "false".
