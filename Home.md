@@ -1,5 +1,3 @@
-# Discord Shell
-
 Discord Shell est un client Discord fait pour être utilisable depuis son terminal sous la forme d'un shell. Le but est de pouvoir entrer des commandes pour se connecter, envoyer des messages, etc.
 
 
