@@ -1,6 +1,6 @@
 La commande `exec` permet l'utilisation de script JS, qui seront ""évalué"" dans le shell.
 
-Cette commande s'utilise de 3 manières :
+Cette commande peut s'utiliser de 3 manières :
 
 * `exec`
 > Vous emmène dans un "environnement" d'exécution, vous pourrerez en sortir en utilisant `exit()`.
@@ -47,7 +47,7 @@ Discord Shell dispose de quelques fonctions dans son code que vous pouvez utilis
 > Effectue une commande du shell, notez que toutes les commandes sont faites pour retourner au menu principal à leur fin d'exécution.
 
 * (async) `getDiscordAccountInfo_fromAPI(<token>)`
-> Obtient des informations sur un compte Discord à partir du token.
+> Obtient des informations sur un compte Discord à partir d'un token.
 
 * (async) `getFriends(<token>)`
 > Obtient la liste d'amis d'un compte Discord à partir de son token.
