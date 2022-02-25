@@ -60,3 +60,17 @@ Supprime votre token de la configuration, vous ne serez donc pas automatiquement
 Affiche des informations sur votre compte (ptdr j'me suis fait ban un double compte en prenant un screen sur un compte utilisateur faite gaffe les bg)
 
 <img src="https://us-east-1.tixte.net/uploads/images.johanstickman.com/DiscordShell-account.png" alt="Capture d'écran" width="1000">
+
+
+## `disconnect`
+
+Supprime votre token de la configuration, vous ne serez donc pas automatiquement reconnecter au prochain démarrage.
+
+
+## `select`
+
+Permet d'ajouter un élément à votre sélection active, celle-ci est utilisée lors d'autre commande (telle que `message`).
+
+Utilisation :
+* 
+
