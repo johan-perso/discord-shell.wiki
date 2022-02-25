@@ -20,7 +20,7 @@ Le fichier modifié par le shell se situe à : `node_modules/discord.js/src/clie
 
 ### Chemin des fichiers
 
-Discord Shell enregistre certains fichiers sur votre disque afin d'enregistrer certaines configurations. Le chemin utilisé pour enregistrer ces dossiers est différent en fonction du système que vous utiliser :
+Discord Shell enregistre certains fichiers sur votre disque afin d'enregistrer certaines configurations. Le chemin utilisé pour enregistrer ces dossiers est différent en fonction du système que vous utilisez :
 
 * Windows : ~\AppData\Roaming\johanstickman-cli\discordshell
 * macOS : ~\library\Preferences\johanstickman-cli\discordshell
