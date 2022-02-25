@@ -72,5 +72,54 @@ Supprime votre token de la configuration, vous ne serez donc pas automatiquement
 Permet d'ajouter un élément à votre sélection active, celle-ci est utilisée lors d'autre commande (telle que `message`).
 
 Utilisation :
-* 
+* Sélectionner un utilisateur :  `select user:<id de l'utilisateur>`
+* Sélectionner un serveur :  `select guild:<id du serveur>`
+* Sélectionner un salon :  `select channel:<id du salon>`
+* Sélectionner un groupe (compte utilisateur) :  `select group:<id du groupe>`
+* Sélectionner un parent (élément au-dessus de la sélection active, par exemple, créateur d'un serveur) : `select parent`
 
+
+## `active`
+
+Permet d'afficher des informations sur la sélection active. Vous pouvez également utiliser la commande `exec active_selection` pour afficher plus d'informations.
+
+<img src="https://us-east-1.tixte.net/uploads/images.johanstickman.com/DiscordShell-active.png" alt="Capture d'écran" width="1000">
+
+
+## `friendlist`
+
+Affiche la liste de vos amis (fonction réservée aux comptes utilisateurs).
+
+
+## `serverlist`
+
+Affiche la liste des serveurs que vous avez rejoints.
+
+<img src="https://us-east-1.tixte.net/uploads/images.johanstickman.com/DiscordShell-serverlist.png" alt="Capture d'écran" width="1000">
+
+
+## `memberlist`
+
+Affiche la liste des membres à partir du serveur actuellement sélectionnée.
+
+<img src="https://us-east-1.tixte.net/uploads/images.johanstickman.com/DiscordShell-memberlist.png" alt="Capture d'écran" width="1000">
+
+
+## `messagelist`
+
+Affiche la liste des messages à partir du salon sélectionnée.
+
+
+## `message`
+
+Permet d'envoyer un message sur le salon sélectionné.
+
+
+## `dmlist`
+
+Affiche la liste des messages privés (fonction réservée aux comptes utilisateurs).
+
+
+## `leave`
+
+Quitte la sélection active (si c'est un serveur, on va quitter le serveur).
