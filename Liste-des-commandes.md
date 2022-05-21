@@ -118,3 +118,8 @@ Affiche la liste des messages privés (fonction réservée aux comptes utilisate
 ## `leave`
 
 Quitte la sélection active (si c'est un serveur, on va quitter le serveur).
+
+
+## `cli-install`
+
+Permet d'installer des CLIs développés par [le créateur de Discord Shell](https://johanstickman.com/cli) sur son appareil.
