@@ -10,7 +10,7 @@ Cette commande peut s'utiliser de 3 manières :
 
 * `exec <lien>`
 > Permet d'exécuter du code JS à partir d'un lien.
-> Exemple : `exec https://text.johanstickman.com/raw/152-e6d5f4gVWc244TcR`
+> Exemple : `exec https://text.johanstickman.com/raw/178-eWP0W15PZ7eY6T7j`
 
 
 ## Exécution à partir d'un lien
@@ -27,15 +27,19 @@ En cas de code "malveillants", vous en serez d'abord alertéet le shell vous dem
 
 ### Retour à la demande de commande
 
-Lors de l'exécution de ce genre de script, le shell **ne va pas** retourner automatiquement à l'accueil. Il est donc (très fortement) recommandé d'appeler la fonction `enterCommand()` au moment où votre script est censé s'arrêter.
+Lors de l'exécution de ce genre de script, le shell **ne va pas** retourner automatiquement à l'accueil. Il est donc (très fortement) recommandé d'appeler la fonction `finishCommand` au moment où votre script est censé s'arrêter (voir la fonction interne associée pour plus d'info).
 
 
 ## Fonctions internes
 
 Discord Shell dispose de quelques fonctions dans son code que vous pouvez utiliser dans le vôtre :
 
-* `enterCommand()`
-> Retourne au menu principal, cette fonction DOIT être exécutée à la fin d'un script.
+* ⚠️ `finishCommand(<retourner au menu d'accueil ?>)`
+> Finaliser une commande ou un script, cette fonction **DOIT** être exécutée à la fin d'un script.
+
+> Noter que lorsqu'une commande est exécuté depuis les arguments Discord Shell, celle-ci ne devrait pas retourner au menu d'accueil.
+
+> Vous devrez être able à utiliser la variable `reAsk` (exemple, `finishCommand(reAsk)`) pour laisser le shell juger de s'il faudrait retourner à l'accueil ou non.
 
 * `setTerminalTitle(<titre>)`
 > Change le titre (ne fonctionne pas dans tous les terminaux).
