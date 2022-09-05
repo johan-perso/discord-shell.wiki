@@ -7,7 +7,7 @@ Certaines commandes du shell disposent de "flags", des éléments qu'on peut raj
 | Commande    | Flag            | Utilité                                                                                                             |
 |-------------|-----------------|---------------------------------------------------------------------------------------------------------------------|
 | message     | --tts           | Permet d'envoyer un message avec l'option text-to-speak                                                             |
-| memberlist  | --notWhois      | Empêche l'envois des pseudos dans l'historique de données [Discord Whois](https://discord-whois.johanstickman.com/) |
+| memberlist  | --notWhois      | Empêche l'envois des pseudos dans l'historique de données [Discord Whois](https://discord-whois.johanstick.me/) |
 | account     | --hideSensitive | Masque les informations sensibles de votre compte (tag, identifiant, email, numéro de téléphone)                    |
 | active      | --hideSensitive | Masque les informations sensibles sur un utilisateur, un serveur, un salon ou un groupe                             |
 | friendlist  | --hideSensitive | Masque les informations sensibles des membres de votre liste d'amis                                                 |
