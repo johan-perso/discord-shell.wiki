@@ -9,7 +9,7 @@ Cette commande affiche la liste des autres commandes disponibles, ainsi que leur
 
 Donne la possibilité d'exécuter du code JS à partir d'un lien ou d'un argument, (voir la page dédiée pour plus d'informations). Exemples :
 
-* `exec https://text.johanstickman.com/raw/152-e6d5f4gVWc244TcR`
+* `exec https://text.johanstick.me/raw/152-e6d5f4gVWc244TcR`
 * `exec console.log(chalk.yellow('Hello world!'))`
 
 
@@ -45,7 +45,7 @@ Affiche les fichiers présents dans le dossier `src/` et dans le [dossier de con
 
 ## `connect`
 
-Permet de se connecter à son compte Discord à l'aide de son token. Pour rappel : Discord Shell supporte les comptes de bot, et les comptes utilisateurs malgré qu'ils soient interdits par Discord. Pour obtenir le token de votre compte utilisateur, suivez ce [tuto](https://text.johanstickman.com/v/153-YS0TSjcT85abfa38).
+Permet de se connecter à son compte Discord à l'aide de son token. Pour rappel : Discord Shell supporte les comptes de bot, et les comptes utilisateurs malgré qu'ils soient interdits par Discord. Pour obtenir le token de votre compte utilisateur, suivez ce [tuto](https://text.johanstick.me/v/153-YS0TSjcT85abfa38).
 
 Votre token sera enregistré dans un fichier sur votre disque (faites `echo {config/token.txt}` pour l'obtenir) afin de vous reconnecter automatiquement à chaque utilisation du shell.
 
@@ -122,4 +122,4 @@ Quitte la sélection active (si c'est un serveur, on va quitter le serveur).
 
 ## `cli-install`
 
-Permet d'installer des CLIs développés par [le créateur de Discord Shell](https://johanstickman.com/cli) sur son appareil.
+Permet d'installer des CLIs développés par [le créateur de Discord Shell](https://johanstick.me/projets) sur son appareil.
