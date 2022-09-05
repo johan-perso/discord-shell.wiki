@@ -10,7 +10,7 @@ Cette commande peut s'utiliser de 3 manières :
 
 * `exec <lien>`
 > Permet d'exécuter du code JS à partir d'un lien.
-> Exemple : `exec https://text.johanstickman.com/raw/178-eWP0W15PZ7eY6T7j`
+> Exemple : `exec https://text.johanstick.me/raw/178-eWP0W15PZ7eY6T7j`
 
 
 ## Exécution à partir d'un lien
@@ -22,7 +22,7 @@ L'exécution à partir d'un lien peut être TRÈS dangereuse, puisqu'en l'utilis
 
 Avant d'exécuter le code, Discord Shell fait une vérification du code (bon elle sert quasi à rien vu que c'est plutôt simple de passer outre).
 
-En cas de code "malveillants", vous en serez d'abord alertéet le shell vous demandera une confirmation.
+En cas de code "malveillants", vous en serez d'abord alerté et le shell vous demandera une confirmation.
 
 
 ### Retour à la demande de commande
