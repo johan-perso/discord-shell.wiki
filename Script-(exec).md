@@ -10,7 +10,7 @@ Cette commande peut s'utiliser de 3 manières :
 
 * `exec <lien>`
 > Permet d'exécuter du code JS à partir d'un lien.
-> Exemple : `exec https://text.johanstick.me/raw/178-eWP0W15PZ7eY6T7j`
+> Exemple : `exec https://text.johanstick.fr/raw/178-eWP0W15PZ7eY6T7j`
 
 
 ## Exécution à partir d'un lien
